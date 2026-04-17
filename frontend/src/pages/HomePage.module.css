@@ -1,0 +1,94 @@
+.page { display: flex; flex-direction: column; gap: 5rem; }
+
+/* Hero */
+.hero { text-align: center; padding: 4rem 0 2rem; }
+.heroPill {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-d);
+  border: 0.5px solid rgba(77,245,192,0.2);
+  padding: 5px 14px;
+  border-radius: 99px;
+  margin-bottom: 1.5rem;
+}
+.heroTitle {
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  line-height: 1.1;
+  margin-bottom: 1.25rem;
+  color: var(--text);
+}
+.heroTitle em { font-style: normal; color: var(--accent); }
+.heroSub {
+  font-size: 15.5px;
+  color: var(--muted);
+  max-width: 520px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+}
+.heroCta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+/* Stats */
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+@media (max-width: 600px) { .statsRow { grid-template-columns: repeat(2, 1fr); } }
+.statCard {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  text-align: center;
+}
+.statVal {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.statLabel { font-size: 11.5px; color: var(--muted); font-family: var(--mono); }
+
+/* Features */
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+@media (max-width: 600px) { .featureGrid { grid-template-columns: 1fr; } }
+.featureCard {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+}
+.featureIcon { font-size: 1.5rem; display: block; margin-bottom: 1rem; }
+.fi_accent { color: var(--accent); }
+.fi_purple { color: var(--purple); }
+.fi_orange { color: var(--orange); }
+.fi_green  { color: #4ADE80; }
+.featureTitle { font-size: 15px; font-weight: 500; margin-bottom: 0.5rem; }
+.featureDesc  { font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+
+/* Pipeline */
+.pipelineSteps { display: flex; flex-direction: column; align-items: flex-start; gap: 0; }
+.pipelineRow   { display: flex; flex-direction: column; }
+.pipelineStep  {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.85rem 1.25rem;
+  min-width: 280px;
+}
+.pipelineNum { font-family: var(--mono); font-size: 10px; color: var(--accent); min-width: 24px; }
+.pipelineLabel { font-size: 13.5px; font-weight: 500; }
+.pipelineArrow { padding: 4px 0 4px 1.25rem; font-size: 14px; color: var(--border-md); }
